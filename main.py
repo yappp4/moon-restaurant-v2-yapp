@@ -4,6 +4,10 @@
 Writes a single 1-240 character review sentence to
 $MAKEFUN_OUTPUT_DIR/entry.txt (or /output/entry.txt when unset).
 Standard library only, no network, deterministic.
+
+The sentence is 232 characters (234 bytes UTF-8: the em dash U+2014
+is 3 bytes), inside the 1-240 gate, verified by running this program
+and counting the output file, not by hand.
 """
 
 import os
